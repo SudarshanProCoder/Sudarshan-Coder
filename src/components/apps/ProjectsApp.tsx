@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ExternalLink, ArrowLeft, Layers, ShieldCheck, Zap, Globe, Bot } from 'lucide-react';
+import { ExternalLink, ArrowLeft, Layers, Zap, Globe, Bot } from 'lucide-react';
 
 const GithubIcon = ({ size = 14 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

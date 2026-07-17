@@ -14,7 +14,7 @@ export const MinesweeperApp = () => {
   const [board, setBoard] = useState<Cell[][]>([]);
   const [gameOver, setGameOver] = useState(false);
   const [gameWon, setGameWon] = useState(false);
-  const [mineCount, setMineCount] = useState(10);
+  const mineCount = 10;
   const [flagCount, setFlagCount] = useState(0);
 
   const rows = 9;

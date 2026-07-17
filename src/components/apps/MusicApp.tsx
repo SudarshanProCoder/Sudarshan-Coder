@@ -20,7 +20,7 @@ const formatTime = (s: number) => {
 // Visualizer bars component
 const AudioVisualizer = ({ isPlaying, analyser }: { isPlaying: boolean; analyser: AnalyserNode | null }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const animRef = useRef<number>();
+  const animRef = useRef<number | null>(null);
 
   useEffect(() => {
     const canvas = canvasRef.current;
